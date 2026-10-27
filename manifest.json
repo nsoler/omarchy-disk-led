@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "nsoler.disk-led",
+  "name": "Disk LED",
+  "version": "1.0.0",
+  "author": "nsoler",
+  "description": "Blinking disk activity light, one combined LED or one per physical disk",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Widget.qml"
+  },
+  "barWidget": {
+    "displayName": "Disk LED",
+    "description": "Blinking disk activity light, one combined LED or one per physical disk",
+    "category": "System",
+    "allowMultiple": true,
+    "defaultSection": "right",
+    "schema": [
+      { "key": "showAllDisks", "type": "boolean", "label": "One LED per disk", "defaultValue": false },
+      { "key": "monitorDisk", "type": "string", "label": "Disk to monitor", "defaultValue": "", "description": "Kernel name such as nvme0n1 or sda. Empty means all disks." },
+      { "key": "distinguishReadWrite", "type": "boolean", "label": "Separate read and write colours", "defaultValue": true },
+      { "key": "style", "type": "enum", "label": "LED style", "options": ["Green/Red", "Green/Yellow", "Yellow/Red", "Gray/Green", "Gray/Yellow", "Gray/Red", "Custom"], "defaultValue": "Green/Red" },
+      { "key": "readColor", "type": "string", "label": "Custom read colour", "defaultValue": "", "description": "#rrggbb, used when the style is Custom." },
+      { "key": "writeColor", "type": "string", "label": "Custom write colour", "defaultValue": "", "description": "#rrggbb, used when the style is Custom." },
+      { "key": "activeColor", "type": "string", "label": "Custom activity colour", "defaultValue": "", "description": "#rrggbb, used when the style is Custom and read/write are not separated." },
+      { "key": "idleColor", "type": "string", "label": "Idle colour", "defaultValue": "", "description": "#rrggbb. Empty follows the theme's muted colour." }
+    ]
+  }
+}
