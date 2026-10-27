@@ -11,11 +11,11 @@ A bar widget for the Omarchy 4 shell: a blinking disk activity light, ported fro
 
 Running it again with a different section moves the widget. You can also move it from **Style → Menu Bar**, by dragging it on the bar, or with `omarchy bar move nsoler.disk-led --section left`.
 
-Once this folder is pushed to a git repo, Omarchy's own installer works too. It asks for the section itself:
+Omarchy's own installer can also install it straight from GitHub. It asks for the section itself:
 
 ```sh
-omarchy plugin add https://github.com/<you>/omarchy-disk-led.git --enable
-./install.sh left --git https://github.com/<you>/omarchy-disk-led.git
+omarchy plugin add https://github.com/nsoler/omarchy-disk-led.git --enable
+./install.sh left --git https://github.com/nsoler/omarchy-disk-led.git
 ```
 
 ## Remove
