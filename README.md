@@ -1,6 +1,6 @@
 # Disk LED for Omarchy 4
 
-A bar widget for the Omarchy 4 shell: a blinking disk activity light, ported from the Rust `disk-led` app in `../disk-led-rs`, which in turn mirrors Disk LED Pro for macOS.
+A bar widget for the Omarchy 4 shell: a blinking disk activity light, ported from a Rust menu-bar app that recreates Disk LED Pro for macOS.
 
 ## Install
 
