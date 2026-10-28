@@ -54,3 +54,13 @@ omarchy bar set nsoler.disk-led idleColor "#303030"   # empty follows the theme'
 ```sh
 node test/model.test.js
 ```
+
+## Icon
+
+`icon.svg` is the source: a green glass LED in a metal bezel, with rays radiating from it. `icon.png` (256×256) installs with the plugin, like other Omarchy plugins' icons. `icon.ico` holds 16–256 px sizes for anywhere a Windows-style icon is needed. To regenerate them after editing the SVG:
+
+```sh
+rsvg-convert -w 256 -h 256 icon.svg -o icon.png
+for s in 16 24 32 48 64 128 256; do rsvg-convert -w $s -h $s icon.svg -o /tmp/icon-$s.png; done
+magick /tmp/icon-{16,24,32,48,64,128,256}.png icon.ico
+```

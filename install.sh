@@ -11,7 +11,7 @@ set -euo pipefail
 ID="nsoler.disk-led"
 PLUGINS_DIR="$HOME/.config/omarchy/plugins"
 HERE="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-FILES=(manifest.json Widget.qml Model.js)
+FILES=(manifest.json Widget.qml Model.js icon.png)
 
 fail() {
   echo "install.sh: $*" >&2
