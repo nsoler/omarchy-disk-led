@@ -4,6 +4,7 @@
   "name": "Disk LED",
   "version": "1.0.0",
   "author": "nsoler",
+  "license": "MIT",
   "description": "Blinking disk activity light, one combined LED or one per physical disk",
   "kinds": [
     "bar-widget"

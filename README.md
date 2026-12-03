@@ -2,6 +2,13 @@
 
 A bar widget for the Omarchy 4 shell: a blinking disk activity light, ported from a Rust menu-bar app that recreates Disk LED Pro for macOS.
 
+## Dependencies
+
+- Omarchy 4 (the Omarchy shell bar)
+- `lsblk` from `util-linux`, which Omarchy already includes
+- `jq`, used by `install.sh`. `gum` is optional and only used for the section prompt.
+- `node`, only to run the tests
+
 ## Install
 
 ```sh
@@ -64,3 +71,7 @@ rsvg-convert -w 256 -h 256 icon.svg -o icon.png
 for s in 16 24 32 48 64 128 256; do rsvg-convert -w $s -h $s icon.svg -o /tmp/icon-$s.png; done
 magick /tmp/icon-{16,24,32,48,64,128,256}.png icon.ico
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
